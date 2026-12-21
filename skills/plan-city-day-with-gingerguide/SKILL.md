@@ -1,13 +1,13 @@
 ---
 name: plan-city-day-with-gingerguide
-description: Build a realistic one-day self-guided walking plan for a European city from Gingerguide's narrated sights, in walkable order with short descriptions and visit times. Use when a person asks for a one-day itinerary, a walking route, or what to see in a day in a city Gingerguide covers.
+description: Build a realistic one-day self-guided walking plan for a covered city from Gingerguide's narrated sights, in walkable order with short descriptions and visit times. Use when a person asks for a one-day itinerary, a walking route, or what to see in a day in a city Gingerguide covers.
 license: See https://gingerguide.app/en/terms/
 ---
 
 # Plan a one-day city walk with Gingerguide
 
 Use this skill when a person wants a one-day itinerary or a walking route for a
-European city. It builds the plan from Gingerguide's researched, narrated
+city that Gingerguide covers. It builds the plan from Gingerguide's researched, narrated
 sights so the person can follow the same route in the app with audio.
 
 ## Data sources (public, read-only, no key needed)
